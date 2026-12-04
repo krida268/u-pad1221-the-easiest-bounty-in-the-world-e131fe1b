@@ -1,2 +1,2 @@
-const fs = await import("node:fs");
-const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output"; fs.mkdirSync(outDir, { recursive: true }); fs.writeFileSync(outDir + "/entry.txt", "susurrus");
+const entryWord: string = "susurrus";
+const { mkdirSync: ensureOutputDir, writeFileSync: writeEntryFile } = await import("node:fs"); const outputDirectory = process.env.MAKEFUN_OUTPUT_DIR ?? "/output"; ensureOutputDir(outputDirectory, { recursive: true }); writeEntryFile(outputDirectory + "/entry.txt", entryWord);

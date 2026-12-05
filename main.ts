@@ -1,9 +1,9 @@
-// Final: vertigo membuat lantai terasa miring dan perut jatuh dalam sekejap; satu kata ini kuat, aneh, dan mengejutkan tanpa perlu penjelasan, jauh dari kata-kata indah yang mudah terlintas di kepala semua orang.
+// Pilihan akhir: vertigo memutar ruangan dan menggeser pijakan dalam satu hembusan; kata tunggal ini terasa dahsyat, ganjil, dan mengagetkan meski tanpa kalimat pendamping, tidak seperti kata elok yang cepat muncul di benak kebanyakan orang.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const chosenWord = "vertigo";
-const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 
-mkdirSync(outDir, { recursive: true });
-writeFileSync(join(outDir, "entry.txt"), chosenWord);
+mkdirSync(outputDir, { recursive: true });
+writeFileSync(join(outputDir, "entry.txt"), chosenWord);
